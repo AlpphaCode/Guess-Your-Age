@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guess Your Age AI 🎂</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="particle-canvas"></div>
+    
+    <main class="glass-container">
+        <section id="landing-screen" class="screen active">
+            <div class="glow-orb primary"></div>
+            <div class="glow-orb secondary"></div>
+            <h1 class="title">Guess Your Age <span class="gradient-text">AI</span></h1>
+            <p class="subtitle">We analyze your internet soul to find out your true age.</p>
+            <div class="features">
+                <span>🧠 40 Weird Questions</span>
+                <span>🔥 Brutally Accurate</span>
+                <span>🎯 Shareable Results</span>
+            </div>
+            <button id="start-btn" class="btn-primary">Start Analysis</button>
+        </section>
+
+        <section id="quiz-screen" class="screen">
+            <div class="progress-bar">
+                <div id="progress-fill"></div>
+            </div>
+            <div class="question-tracker">Question <span id="current-q-num">1</span> / 40</div>
+            
+            <h2 id="question-text" class="question">Loading...</h2>
+            
+            <div id="options-container" class="options-grid">
+                </div>
+        </section>
+
+        <section id="loading-screen" class="screen">
+            <div class="spinner"></div>
+            <h2 id="loading-msg" class="loading-text">Consulting ancient memes...</h2>
+        </section>
+
+        <section id="results-screen" class="screen">
+            <h2 class="result-heading">Your True Age:</h2>
+            <div class="main-age-display">
+                <span id="estimated-age" class="gradient-text huge-number">--</span>
+            </div>
+            <div class="confidence">Confidence: <span id="confidence-score">87%</span></div>
+            
+            <h3 id="user-title" class="user-title">The Meme Archaeologist</h3>
+            <p id="funny-explanation" class="explanation">You know what a floppy disk is but still use TikTok every day. You're trapped between generations.</p>
+            
+            <div class="sub-ages">
+                <div class="age-card">
+                    <span class="icon">👶</span>
+                    <span class="label">Mental Age</span>
+                    <span id="mental-age" class="value">--</span>
+                </div>
+                <div class="age-card">
+                    <span class="icon">🧠</span>
+                    <span class="label">Internet Age</span>
+                    <span id="internet-age" class="value">--</span>
+                </div>
+                <div class="age-card">
+                    <span class="icon">🎮</span>
+                    <span class="label">Gamer Age</span>
+                    <span id="gamer-age" class="value">--</span>
+                </div>
+                <div class="age-card">
+                    <span class="icon">📱</span>
+                    <span class="label">Social Age</span>
+                    <span id="social-age" class="value">--</span>
+                </div>
+            </div>
+
+            <div class="actions">
+                <button id="share-btn" class="btn-secondary">Share Result</button>
+                <button id="restart-btn" class="btn-ghost">Take Again</button>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
